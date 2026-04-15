@@ -1,0 +1,19 @@
+[Presets]
+lastLoadedOutputPreset=Thinkpad Convolver
+
+[StreamInputs]
+inputDevice=alsa_input.pci-0000_64_00.6.HiFi__Mic1__source
+
+[StreamOutputs]
+mostUsedPresets=Thinkpad Convolver,ThinkPad Z13 Gen 1
+outputDevice=alsa_output.pci-0000_64_00.6.HiFi__Speaker__sink
+plugins=convolver#0
+usedPresets=ThinkPad Z13 Gen 1:8,Thinkpad Convolver:9
+visiblePage=pluginsPage
+visiblePlugin=convolver#0
+
+[Window]
+autostartOnLogin=true
+height=924
+visiblePresetSheetPage=autoloadingPage
+width=760

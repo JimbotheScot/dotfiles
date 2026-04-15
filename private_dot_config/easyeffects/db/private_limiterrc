@@ -1,0 +1,7 @@
+[soe][Limiter#0]
+alrAttack=100
+alrRelease=1000
+dithering=8
+gainBoost=false
+sidechainPreamp=-8.049116928532385e-16
+stereoLink=50
